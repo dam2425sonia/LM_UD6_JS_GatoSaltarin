@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    height: 100vh;
+    overflow: hidden; /* evita scroll por el gato */
+    position: relative;
+}
+
+#gato {
+    width: 100px;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    transition: transform 0.2s linear; /* suaviza el movimiento */
+}
